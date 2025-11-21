@@ -1,0 +1,50 @@
+/* Base styling remains the same as before... */
+
+@media (max-width: 768px) {
+  .villa-container {
+    padding: 10px;
+  }
+
+  .thumbnail-gallery {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .thumbnail-gallery img {
+    width: 48%;
+  }
+}
+
+@media (max-width: 480px) {
+  .thumbnail-gallery img {
+    width: 100%;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+}
+
+/* Animations */
+.main-image {
+  animation: fadeIn 1s ease-in-out;
+}
+
+.thumbnail-gallery img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-button {
+  transition: background-color 0.3s ease;
+}
+
+.whatsapp-button:hover {
+  background-color: #1ebe5d;
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
